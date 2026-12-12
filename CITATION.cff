@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Revisiting 3-3-1 self-interacting scalar dark matter: Higgs-portal exclusion and neutron-star tidal limits"
+authors:
+  - family-names: Lan
+    given-names: Nguyen Quynh
+# TODO: add the other authors, an ORCID for each, and the paper's DOI once published
+type: software
